@@ -5,8 +5,9 @@ Repository for the source files of the **FallGuys** obstacle platformer built in
 ## Builds & Gameplay Videos
 
 * **Windows Build (.zip):** [PASTE_GOOGLE_DRIVE_BUILD_LINK_HERE]
-* **Gameplay Video 1 (Levels & Mechanics):https://drive.google.com/file/d/1B5TaxFGDXkl33lVb6RxE7E7gLHRj2NGA/view?usp=sharing
-* **Gameplay Video 2 (Full Run / Additional Stages):** [PASTE_GOOGLE_DRIVE_VIDEO_2_LINK_HERE]
+* **Video 1 — Endterm Showcase:https://drive.google.com/file/d/1B5TaxFGDXkl33lVb6RxE7E7gLHRj2NGA/view?usp=sharing
+* **Video 2 — Museum Level:https://drive.google.com/file/d/1fx8F0V_-RIJ_Ixon5-ksErnGJW1gjXdk/view?usp=sharing
+* **Video 3 — Upside Down Level:https://drive.google.com/file/d/1AAyGYSLmJ-38pjDMXGByKDyjQzgoQFA_/view?usp=sharing
 
 ## Key Features & Levels
 
