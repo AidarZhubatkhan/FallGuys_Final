@@ -13,6 +13,7 @@ Repository for the source files of the **FallGuys** obstacle platformer built in
 
 * Obstacle platformer mechanics and hazards (moving/rotating obstacles, traps, checkpoints, pause menu, and level progression)
 * Multiple stages including Museum and Upside Down levels
+* Pause is P
 
 ## How to Run the Windows Build
 
