@@ -4,16 +4,16 @@ Repository for the source files of the **FallGuys** obstacle platformer built in
 
 ## Builds & Gameplay Videos
 
-* **Windows Build (.zip):https://drive.google.com/file/d/15xyfsT9Fv0N25YJn31dEnI1cDxrYyVFe/view?usp=sharing
-* **Video 1 — Endterm Showcase:https://drive.google.com/file/d/1B5TaxFGDXkl33lVb6RxE7E7gLHRj2NGA/view?usp=sharing
-* **Video 2 — Museum Level:https://drive.google.com/file/d/1fx8F0V_-RIJ_Ixon5-ksErnGJW1gjXdk/view?usp=sharing
-* **Video 3 — Upside Down Level:https://drive.google.com/file/d/1AAyGYSLmJ-38pjDMXGByKDyjQzgoQFA_/view?usp=sharing
+* **Windows Build (.zip):** https://drive.google.com/file/d/15xyfsT9Fv0N25YJn31dEnI1cDxrYyVFe/view?usp=sharing
+* **Video 1 — Endterm Showcase:** https://drive.google.com/file/d/1B5TaxFGDXkl33lVb6RxE7E7gLHRj2NGA/view?usp=sharing
+* **Video 2 — Museum Level:** https://drive.google.com/file/d/1fx8F0V_-RIJ_Ixon5-ksErnGJW1gjXdk/view?usp=sharing
+* **Video 3 — Upside Down Level:** https://drive.google.com/file/d/1AAyGYSLmJ-38pjDMXGByKDyjQzgoQFA_/view?usp=sharing
 
 ## Key Features & Levels
 
 * Obstacle platformer mechanics and hazards (moving/rotating obstacles, traps, checkpoints, pause menu, and level progression)
 * Multiple stages including Museum and Upside Down levels
-* Pause is P
+* Pause is P.
 
 ## How to Run the Windows Build
 
